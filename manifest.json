@@ -1,0 +1,50 @@
+{
+  "entrypoint": "index.html",
+  "entrypoint_sha256": "aad85342a929ff054ea3f1ce99761e47df27f288c6d113d7c9d6836f462d3aca",
+  "dependencies": [
+    {
+      "path": "fonts.css",
+      "sha256": "69f2395623487b4a05f469d67c4c4aac510a243121594c5f0fc0231967c86c28"
+    },
+    {
+      "path": "FeVQS0NQpLYglo50H55Q2A.woff2",
+      "sha256": "1baa62c929fe7c727c220d2eda97f8a04ff4b3c6a6a30645bfdf3f23c1210875"
+    },
+    {
+      "path": "FeVQS0NQpLYglo50H5xQ2Ixi.woff2",
+      "sha256": "ced6261be350a3628f9e125678e7953730ceb3919976321b00bbdae6d98b6708"
+    },
+    {
+      "path": "FeVfS0NQpLYgnjVRCg.woff2",
+      "sha256": "5fae182e54dfce4ad7cfd96cc8c55bd19ca3fb562eaa5fd676b56cc7f7310a7d"
+    },
+    {
+      "path": "FeVfS0NQpLYgnjdRCqFx.woff2",
+      "sha256": "2cbc94e2277a4e12fe363d835c5ff4c3a78c2d2760556bcb22eadcca48ebf87a"
+    },
+    {
+      "path": "or30Q7v33eiDljA1IufXTtVf7V6RvEEdhQlk0LlGxCyaePiUTNw.woff2",
+      "sha256": "27fd789f4089b6aa76494638b3f94a6c00c69a0519e38add75a3c7e852cab1bc"
+    },
+    {
+      "path": "or30Q7v33eiDljA1IufXTtVf7V6RvEEdhQlk0LlGxCyaePiWTNzENg.woff2",
+      "sha256": "8dd0a0bc744eca2c6d5d618bf002f8ef98b2948b31020e3cb64fe3587c9abb74"
+    },
+    {
+      "path": "or30Q7v33eiDljA1IufXTtVf7V6RvEEdhQlk0LlGxCyaePiZTNzENg.woff2",
+      "sha256": "a8d376cc2113e5ab5174bf306b27ebb3b46f84c2e4ce527dd58d110aaf265471"
+    },
+    {
+      "path": "or30Q7v33eiDljA1IufXTtVf7V6RvEEdhQlk0LlGxCyaePiaTNzENg.woff2",
+      "sha256": "c088f4c4bf6d47d549adf622d8cd3c5e19164e7ead11931d8a2ff8832ba256d8"
+    }
+  ],
+  "derived_outputs": [
+    {
+      "path": "../05_deliverables/2026-08-13_jaffa-ai_landing_d2-narrative-bundle_v1.2.html",
+      "built_from_sha": "46112d00fc4db2338921bd8a30a819bc4c77811fe0478d332f0ac81163a69536"
+    }
+  ],
+  "updated_at": "2026-08-17T16:00:00+03:00",
+  "promoted_from": "2026-08-17_jaffa-ai_landing_copy-tweaks_v2.21.html + noindex meta"
+}
